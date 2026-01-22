@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool translatable="false" name="config_wifi_background_scan_support">true</bool>
+    <bool translatable="false" name="config_wifi_connected_mac_randomization_supported">true</bool>
+    <bool translatable="false" name="config_wifi_p2p_mac_randomization_supported">true</bool>
+    <bool translatable="false" name="config_wifi_softap_acs_supported">true</bool>
+    <bool translatable="false" name="config_wifi_softap_ieee80211ac_supported">true</bool>
+    <bool translatable="false" name="config_wifiSoftapIeee80211axSupported">true</bool>
+    <bool translatable="false" name="config_wifiSoftapAutoAppendLowerBandsToBandConfigurationEnabled">false</bool>
+    <bool translatable="false" name="config_wifiDisableUnwantedNetworkOnLowRssi">true</bool>
+    <bool translatable="false" name="config_wifiEnableApfOnNonPrimarySta">true</bool>
+    <bool translatable="false" name="config_wifiAllowInsecureEnterpriseConfigurationsForSettingsAndSUW">true</bool>
+    <integer translatable="false" name="config_wifiDisableReasonAssociationRejectionThreshold">5</integer>
+    <integer translatable="false" name="config_wifiDisableReasonAuthenticationFailureThreshold">5</integer>
+    <integer translatable="false" name="config_wifiPnoScanIntervalMultiplier">6</integer>
+    <integer-array translatable="false" name="config_wifiDisconnectedScanIntervalScheduleSec">
+        <item>20</item>
+    </integer-array>
+    <string translatable="false" name="config_wifi_tcp_buffers">524288,1048576,16777216,262144,524288,16777216</string>
+</resources>

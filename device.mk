@@ -3,6 +3,16 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Overlay
+PRODUCT_PACKAGES += \
+    FrameworkOverlayGemstone \
+    SystemUIOverlayGemstone \
+    WifiOverlayGemstone
+
+# Shipping API
+PRODUCT_SHIPPING_API_LEVEL := 31
+BOARD_SHIPPING_API_LEVEL := 30
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)

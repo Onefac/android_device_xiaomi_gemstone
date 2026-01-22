@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Doze -->
+    <bool name="config_dozePulsePickup">true</bool>
+    <bool name="config_dozePickupGestureEnabled">false</bool>
+    <bool name="config_enableBurnInProtection">true</bool>
+
+    <!-- SurfaceFlinger has limited alpha compositing -->
+    <bool name="config_sf_limitedAlpha">true</bool>
+
+    <!-- Display cutout -->
+    <string translatable="false" name="config_mainBuiltInDisplayCutout">M 559,65 A 19,19 0 0 1 540,83 19,19 0 0 1 521,65 19,19 0 0 1 540,46 19,19 0 0 1 559,65 Z @left</string>
+</resources>
