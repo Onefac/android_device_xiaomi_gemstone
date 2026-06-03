@@ -51,6 +51,9 @@ vendor.display.svi.config=1
 vendor.display.svi.config_path=/vendor/etc/SVIConfig.xml
 vendor.display.use_smooth_motion=0
 
+# Fingerprint
+ro.hardware.fp.sideCap=true
+
 # Haptics
 sys.haptic.ignoreWhenCamera=true
 
