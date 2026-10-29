@@ -20,4 +20,9 @@ PRODUCT_BRAND := Redmi
 PRODUCT_MODEL := 22111317G
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    DeviceProduct=sunstone_global
+    BuildDesc="sunstone_global-user 14 UKQ1.230917.001 V816.0.9.0.UMQMIXM release-keys" \
+    BuildFingerprint=Redmi/sunstone_global/sunstone:14/UKQ1.230917.001/V816.0.9.0.UMQMIXM:user/release-keys \
+    DeviceName=sunstone \
+    DeviceProduct=sunstone_global \
+    SystemDevice=sunstone \
+    SystemName=sunstone_global
