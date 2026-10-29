@@ -28,5 +28,11 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/mm-drivers/sync_fence \
     qcom/opensource/display-drivers/msm
 
+# Board
+TARGET_BOOTLOADER_BOARD_NAME := gemstone
+
+# DTB
+TARGET_MERGE_DTBOS_WILDCARD := gemstone*
+
 # Include the proprietary files BoardConfig.
 include vendor/xiaomi/gemstone/BoardConfigVendor.mk
