@@ -41,5 +41,8 @@ TARGET_MERGE_DTBOS_WILDCARD := gemstone*
 DEVICE_PROPERTIES_PATH := $(DEVICE_PATH)/properties
 TARGET_VENDOR_PROP += $(DEVICE_PROPERTIES_PATH)/vendor.prop
 
+# VINTF
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
+
 # Include the proprietary files BoardConfig.
 include vendor/xiaomi/gemstone/BoardConfigVendor.mk
