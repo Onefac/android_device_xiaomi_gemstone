@@ -58,6 +58,7 @@ qcom-spmi-adc5.ko
 qcom-vadc-common.ko
 smcinvoke_dlkm.ko
 msm_drm.ko
+focaltech_tp.ko
 msm-mmrm.ko
 qseecom_dlkm.ko
 bq25890_charger.ko
