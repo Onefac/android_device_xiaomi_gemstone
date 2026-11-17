@@ -139,3 +139,4 @@ hdcp_qseecom_dlkm.ko
 smcinvoke_dlkm.ko
 tz_log_dlkm.ko
 qseecom_dlkm.ko
+msm_kgsl.ko
