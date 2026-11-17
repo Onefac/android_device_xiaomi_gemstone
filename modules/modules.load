@@ -149,3 +149,8 @@ sc8551_charger.ko
 ln8000_charger.ko
 ln8000_charger_2.ko
 pd_policy_manager.ko
+snd_event_dlkm.ko
+q6_notifier_dlkm.ko
+q6_pdr_dlkm.ko
+apr_dlkm.ko
+adsp_loader_dlkm.ko

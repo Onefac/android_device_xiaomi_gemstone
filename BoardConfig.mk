@@ -28,6 +28,7 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/mm-drivers/sync_fence \
     qcom/opensource/display-drivers/msm \
     qcom/opensource/dsp-kernel \
+    qcom/opensource/audio-kernel-legacy \
     qcom/opensource/graphics-kernel \
     qcom/opensource/touch-drivers
 
