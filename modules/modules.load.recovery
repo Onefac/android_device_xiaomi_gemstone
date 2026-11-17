@@ -62,4 +62,5 @@ focaltech_tp.ko
 msm-mmrm.ko
 qseecom_dlkm.ko
 bq25890_charger.ko
+sm5602_fg.ko
 tcpci_rt1711h.ko

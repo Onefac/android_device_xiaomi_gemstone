@@ -140,3 +140,6 @@ smcinvoke_dlkm.ko
 tz_log_dlkm.ko
 qseecom_dlkm.ko
 msm_kgsl.ko
+bq25890_charger.ko
+sm5602_fg.ko
+tcpci_rt1711h.ko
