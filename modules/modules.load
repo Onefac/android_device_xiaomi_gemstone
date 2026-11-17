@@ -137,6 +137,7 @@ tz_log_dlkm.ko
 msm_drm.ko
 focaltech_tp.ko
 msm-mmrm.ko
+msm_video.ko
 qcedev-mod_dlkm.ko
 qcrypto-msm_dlkm.ko
 qce50_dlkm.ko
