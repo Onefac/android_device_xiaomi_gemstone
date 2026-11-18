@@ -14,4 +14,8 @@
 
     <!-- Display cutout -->
     <string translatable="false" name="config_mainBuiltInDisplayCutout">M 559,65 A 19,19 0 0 1 540,83 19,19 0 0 1 521,65 19,19 0 0 1 540,46 19,19 0 0 1 559,65 Z @left</string>
+
+    <!-- Display refresh rate -->
+    <integer name="config_defaultPeakRefreshRate">120</integer>
+    <integer name="config_defaultRefreshRate">0</integer>
 </resources>
