@@ -59,6 +59,7 @@ PRODUCT_PACKAGES += \
     ApertureOverlayGemstone \
     FrameworkOverlayGemstone \
     FrameworkOverlayMoonstone \
+    SettingsOverlayGemstone \
     SystemUIOverlayGemstone \
     WifiOverlayGemstone
 
