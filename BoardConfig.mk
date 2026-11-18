@@ -44,7 +44,8 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/datarmnet-ext/wlan \
     qcom/opensource/wlan/platform \
     qcom/opensource/wlan/qcacld-3.0/.wlan \
-    qcom/opensource/bt-kernel
+    qcom/opensource/bt-kernel \
+    st/opensource/driver
 
 # Board
 TARGET_BOOTLOADER_BOARD_NAME := gemstone
