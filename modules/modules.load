@@ -138,6 +138,8 @@ msm_drm.ko
 focaltech_tp.ko
 msm-mmrm.ko
 msm_video.ko
+wl2866d.ko
+camera.ko
 qcedev-mod_dlkm.ko
 qcrypto-msm_dlkm.ko
 qce50_dlkm.ko
