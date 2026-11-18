@@ -20,6 +20,10 @@ $(call soong_config_set,lineage_health,charging_control_charging_disabled,0)
 PRODUCT_PACKAGES += \
     init.gemstone.rc
 
+# NFC
+PRODUCT_PACKAGES += \
+    android.hardware.nfc-service.st
+
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworkOverlayGemstone \
