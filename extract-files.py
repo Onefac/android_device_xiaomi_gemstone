@@ -99,7 +99,10 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/camera/components/com.qti.node.mialgocontrol.so': blob_fixup()
         .add_needed('libpiex_shim.so'),
     # The Snapdragon color manager only reads JSON V3 panel calibrations
-    'vendor/etc/display/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.json': blob_fixup()
+    (
+        'vendor/etc/display/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.json',
+        'vendor/etc/moonstone/display/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.json',
+    ): blob_fixup()
         .call(blob_fixup_qdcm_calib, need_tmp_dir=False),
     # The A14 google/vendor codec lists are not shipped, Dolby is (like media_codecs_blair.xml)
     'vendor/etc/media_codecs_blair_lite.xml': blob_fixup()

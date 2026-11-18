@@ -413,6 +413,23 @@ vendor/etc/media_codecs_blair_lite.xml
 vendor/etc/media_codecs_performance_blair_lite.xml
 vendor/etc/media_profiles_blair_lite.xml
 
+# Moonstone
+# Extracted from moonstone OS1.0.26.0.UMPMIXM with --section Moonstone, bind mounted by init
+vendor/etc/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.xml:vendor/etc/moonstone/display/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.json|0baff29d0fcc22576d2973fdc78b6a3b62dfe22a|fb7589ce37325c79c5e4aa91431b9258247c3941
+vendor/lib64/camera/com.qti.tuned.m17_sunny_s5kjn1_wide.bin:vendor/etc/moonstone/camera/com.qti.tuned.m17_sunny_s5kjn1_wide.bin|43f35031dbb5bacd6085a8b15f7753ac11a40e8a
+vendor/etc/thermal-arvr.conf:vendor/etc/moonstone/thermal-arvr.conf|f37e777510838a8872606920b43fc4a04d462e84
+vendor/etc/thermal-camera.conf:vendor/etc/moonstone/thermal-camera.conf|942f142b39558c2fcd0a7dd35932416d3b0595f6
+vendor/etc/thermal-class0.conf:vendor/etc/moonstone/thermal-class0.conf|ed1644b8f2a462221f598c59cec9e37c3f197058
+vendor/etc/thermal-mgame.conf:vendor/etc/moonstone/thermal-mgame.conf|141fe01280679742ff0b48150a14592de0e90c92
+vendor/etc/thermal-nolimits.conf:vendor/etc/moonstone/thermal-nolimits.conf|cebc5260673fcb26b4696dbd7c43b2d3dd2e92d6
+vendor/etc/thermal-normal-india.conf:vendor/etc/moonstone/thermal-normal-india.conf|a905fe0e4b35a76a52839bddb86af918461a795c
+vendor/etc/thermal-normal.conf:vendor/etc/moonstone/thermal-normal.conf|fe9c37651e33d980624b6b3374cd505975467830
+vendor/etc/thermal-phone.conf:vendor/etc/moonstone/thermal-phone.conf|a65565bfa3825d0d3e7d93e994b515dbfda4e385
+vendor/etc/thermal-tgame.conf:vendor/etc/moonstone/thermal-tgame.conf|6cd6a1ecf18f4995685e7be0971a2531c64dae18
+vendor/etc/thermal-video.conf:vendor/etc/moonstone/thermal-video.conf|fd6464068902ef970d87fe887f9f3e8927fc1f39
+vendor/etc/thermal-youtube.conf:vendor/etc/moonstone/thermal-youtube.conf|867a11af44c007899e98049ab8e3e06c6f98ca2c
+vendor/etc/thermald-devices.conf:vendor/etc/moonstone/thermald-devices.conf|7a8a2474b3de73021fadc1568a8138b3194a3704
+
 # NFC
 vendor/etc/libnfc-hal-st.conf
 vendor/etc/libnfc-mtp-SN100.conf
