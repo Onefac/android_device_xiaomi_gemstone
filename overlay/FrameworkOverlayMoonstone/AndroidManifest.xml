@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="android.overlay.moonstone">
+    <overlay android:targetPackage="android"
+             android:requiredSystemPropertyName="ro.product.vendor.device"
+             android:requiredSystemPropertyValue="moonstone"
+             android:isStatic="true"
+             android:priority="901" />
+</manifest>

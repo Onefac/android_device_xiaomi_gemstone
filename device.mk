@@ -47,6 +47,7 @@ PRODUCT_PACKAGES += \
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworkOverlayGemstone \
+    FrameworkOverlayMoonstone \
     SystemUIOverlayGemstone \
     WifiOverlayGemstone
 
