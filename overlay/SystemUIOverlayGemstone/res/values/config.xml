@@ -7,4 +7,23 @@
     <!-- Refresh rate -->
     <integer name="config_keyguardMaxRefreshRate">60</integer>
     <integer name="config_screenRecorderMaxFramerate">60</integer>
+
+    <!-- Doze: brightness from the Xiaomi AOD sensor (-1 keeps the current value) -->
+    <string name="doze_brightness_sensor_type" translatable="false">xiaomi.sensor.aod</string>
+    <integer-array name="config_doze_brightness_sensor_to_brightness">
+        <item>-1</item>
+        <item>-1</item>
+        <item>-1</item>
+        <item>1</item>
+        <item>255</item>
+        <item>1</item>
+    </integer-array>
+    <integer-array name="config_doze_brightness_sensor_to_scrim_opacity">
+        <item>-1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+    </integer-array>
 </resources>
