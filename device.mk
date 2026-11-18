@@ -34,6 +34,8 @@ $(call soong_config_set,lineage_health,charging_control_charging_disabled,0)
 PRODUCT_PACKAGES += \
     init.gemstone.rc
 
+$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):init_xiaomi_gemstone)
+
 # Input
 PRODUCT_COPY_FILES += \
     device/xiaomi/gemstone/configs/keylayout/holi-qrdsku1-snd-card_Button_Jack.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/holi-qrdsku1-snd-card_Button_Jack.kl

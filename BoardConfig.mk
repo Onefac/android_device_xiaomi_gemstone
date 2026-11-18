@@ -49,6 +49,7 @@ TARGET_KERNEL_EXT_MODULES := \
 
 # Board
 TARGET_BOOTLOADER_BOARD_NAME := gemstone
+TARGET_OTA_ASSERT_DEVICE := gemstone,sunstone,moonstone
 
 # DTB
 TARGET_MERGE_DTBS_WILDCARD := blair
