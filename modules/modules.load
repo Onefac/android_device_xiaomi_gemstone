@@ -143,3 +143,7 @@ msm_kgsl.ko
 bq25890_charger.ko
 sm5602_fg.ko
 tcpci_rt1711h.ko
+sc8551_charger.ko
+ln8000_charger.ko
+ln8000_charger_2.ko
+pd_policy_manager.ko
