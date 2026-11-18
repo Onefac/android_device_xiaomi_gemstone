@@ -53,6 +53,8 @@ vendor.display.svi.config_path=/vendor/etc/SVIConfig.xml
 vendor.display.use_smooth_motion=0
 
 # Fingerprint
+persist.vendor.fingerprint.sensor_location=1080|960|0|local:4630947218746568833
+persist.vendor.fingerprint.type=side
 ro.hardware.fp.sideCap=true
 
 # Haptics

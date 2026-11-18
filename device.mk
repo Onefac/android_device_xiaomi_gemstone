@@ -7,6 +7,16 @@
 PRODUCT_COPY_FILES += \
     device/xiaomi/gemstone/configs/audio/audio_policy_configuration_a2dp_offload_disabled.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_disabled.xml
 
+# Fingerprint
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint-service.xiaomi
+
+PRODUCT_COPY_FILES += \
+    device/xiaomi/gemstone/configs/idc/uinput-fpc.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/uinput-fpc.idc \
+    device/xiaomi/gemstone/configs/idc/uinput-goodixfp.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/uinput-goodixfp.idc \
+    device/xiaomi/gemstone/configs/keylayout/uinput-fpc.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpc.kl \
+    device/xiaomi/gemstone/configs/keylayout/uinput-goodix.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-goodix.kl
+
 # Health
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
