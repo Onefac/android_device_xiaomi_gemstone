@@ -2,6 +2,9 @@ on boot
     # Charging control
     chown system system /sys/class/power_supply/battery/constant_charge_current
 
+    # Touch
+    chown system system /sys/bus/i2c/drivers/fts_ts/2-0038/fts_gesture_mode
+
     # Haptics
     chown system system /sys/class/leds/vibrator/activate
     chown system system /sys/class/leds/vibrator/duration
