@@ -1,0 +1,1 @@
+type sysfs_tp_gesture, sysfs_type, fs_type;
