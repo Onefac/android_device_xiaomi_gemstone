@@ -56,6 +56,7 @@ PRODUCT_PACKAGES += \
 
 # Overlay
 PRODUCT_PACKAGES += \
+    ApertureOverlayGemstone \
     FrameworkOverlayGemstone \
     FrameworkOverlayMoonstone \
     SystemUIOverlayGemstone \
