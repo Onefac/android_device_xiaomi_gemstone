@@ -200,3 +200,4 @@ stm_nfc_i2c.ko
 leds-gpio.ko
 gf_spi.ko
 fpc1020_platform_tee.ko
+ir-spi.ko
