@@ -7,6 +7,10 @@
 PRODUCT_COPY_FILES += \
     device/xiaomi/gemstone/configs/audio/audio_policy_configuration_a2dp_offload_disabled.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_disabled.xml
 
+# Display
+PRODUCT_COPY_FILES += \
+    device/xiaomi/gemstone/configs/displayconfig/display_id_4630947218746568833.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947218746568833.xml
+
 # Fingerprint
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service.xiaomi
