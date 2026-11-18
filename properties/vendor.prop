@@ -35,6 +35,9 @@ ro.vendor.audio.soundtrigger=sva
 # Bluetooth
 persist.vendor.service.bdroid.soc.alwayson=true
 
+# Camera
+camera.disable_zsl_mode=1
+
 # DPM
 persist.vendor.dpm.feature=11
 
@@ -59,6 +62,9 @@ ro.hardware.fp.sideCap=true
 
 # Haptics
 sys.haptic.ignoreWhenCamera=true
+
+# Media
+ro.media.xml_variant.profiles=_vendor
 
 # NFC
 ro.vendor.nfc.repair=1
