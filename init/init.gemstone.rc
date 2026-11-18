@@ -29,3 +29,21 @@ on boot
 
     chown system system /dev/goodix_fp
     chmod 0660 /dev/goodix_fp
+
+# Moonstone (SM6375) tuning, before any HAL starts
+on early-fs && property:ro.product.vendor.device=moonstone
+    mount none /vendor/etc/moonstone/camera/com.qti.tuned.m17_sunny_s5kjn1_wide.bin /vendor/lib64/camera/com.qti.tuned.m17_sunny_s5kjn1_wide.bin bind
+    mount none /vendor/etc/moonstone/display/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.json /vendor/etc/display/qdcm_calib_data_xiaomi_m17_38_0c_0a_fhd_dsc_video_dsi_panel.json bind
+    mount none /vendor/etc/moonstone/displayconfig/display_id_4630947218746568833.xml /vendor/etc/displayconfig/display_id_4630947218746568833.xml bind
+    mount none /vendor/etc/moonstone/thermal-arvr.conf /vendor/etc/thermal-arvr.conf bind
+    mount none /vendor/etc/moonstone/thermal-camera.conf /vendor/etc/thermal-camera.conf bind
+    mount none /vendor/etc/moonstone/thermal-class0.conf /vendor/etc/thermal-class0.conf bind
+    mount none /vendor/etc/moonstone/thermal-mgame.conf /vendor/etc/thermal-mgame.conf bind
+    mount none /vendor/etc/moonstone/thermal-nolimits.conf /vendor/etc/thermal-nolimits.conf bind
+    mount none /vendor/etc/moonstone/thermal-normal-india.conf /vendor/etc/thermal-normal-india.conf bind
+    mount none /vendor/etc/moonstone/thermal-normal.conf /vendor/etc/thermal-normal.conf bind
+    mount none /vendor/etc/moonstone/thermal-phone.conf /vendor/etc/thermal-phone.conf bind
+    mount none /vendor/etc/moonstone/thermal-tgame.conf /vendor/etc/thermal-tgame.conf bind
+    mount none /vendor/etc/moonstone/thermal-video.conf /vendor/etc/thermal-video.conf bind
+    mount none /vendor/etc/moonstone/thermal-youtube.conf /vendor/etc/thermal-youtube.conf bind
+    mount none /vendor/etc/moonstone/thermald-devices.conf /vendor/etc/thermald-devices.conf bind

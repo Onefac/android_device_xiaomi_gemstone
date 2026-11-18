@@ -18,7 +18,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.allocator@4.0-service.gemstone
 
 PRODUCT_COPY_FILES += \
-    device/xiaomi/gemstone/configs/displayconfig/display_id_4630947218746568833.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947218746568833.xml
+    device/xiaomi/gemstone/configs/displayconfig/display_id_4630947218746568833.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947218746568833.xml \
+    device/xiaomi/gemstone/configs/displayconfig/moonstone/display_id_4630947218746568833.xml:$(TARGET_COPY_OUT_VENDOR)/etc/moonstone/displayconfig/display_id_4630947218746568833.xml
 
 # Fingerprint
 PRODUCT_PACKAGES += \
