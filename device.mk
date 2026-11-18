@@ -20,6 +20,10 @@ $(call soong_config_set,lineage_health,charging_control_charging_disabled,0)
 PRODUCT_PACKAGES += \
     init.gemstone.rc
 
+# Input
+PRODUCT_COPY_FILES += \
+    device/xiaomi/gemstone/configs/keylayout/holi-qrdsku1-snd-card_Button_Jack.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/holi-qrdsku1-snd-card_Button_Jack.kl
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.st

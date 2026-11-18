@@ -1,0 +1,7 @@
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+
+# The stock MBHC config reports the headset volume buttons as BTN_1/BTN_2.
+key 226   HEADSETHOOK
+key 257   VOLUME_UP
+key 258   VOLUME_DOWN
