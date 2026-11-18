@@ -197,3 +197,4 @@ rmnet_shs.ko
 rmnet_aps.ko
 rmnet_sch.ko
 stm_nfc_i2c.ko
+leds-gpio.ko
