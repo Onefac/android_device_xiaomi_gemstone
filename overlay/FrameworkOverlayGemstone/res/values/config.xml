@@ -18,4 +18,21 @@
     <!-- Display refresh rate -->
     <integer name="config_defaultPeakRefreshRate">120</integer>
     <integer name="config_defaultRefreshRate">0</integer>
+
+    <!-- Vibrator: the ERM motor needs long pulses to spin up -->
+    <integer-array name="config_virtualKeyVibePattern">
+        <item>80</item>
+    </integer-array>
+    <integer-array name="config_longPressVibePattern">
+        <item>110</item>
+    </integer-array>
+    <integer-array name="config_doubleClickVibePattern">
+        <item>0</item>
+        <item>80</item>
+        <item>100</item>
+        <item>80</item>
+    </integer-array>
+    <integer-array name="config_clockTickVibePattern">
+        <item>55</item>
+    </integer-array>
 </resources>
